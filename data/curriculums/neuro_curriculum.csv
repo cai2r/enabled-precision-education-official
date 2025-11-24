@@ -1,0 +1,103 @@
+ID,pathology,Y 1 Prio,Y 1 Num Cases,Y 1 Modalities,Y 2 Prio,Y 2 Num Cases,Y 2 Modalities,Y 3 Prio,Y 3 Num Cases,Y 3 Modalities,Y 4 Prio,Y 4 Num Cases
+1,Acute ACA infarct,1,2,,1,4,,2,4,,3,4
+2,Acute brainstem infarct,1,2,,1,4,,1,6,,1,8
+3,Acute cerebellar infarct,1,2,,1,4,,1,6,,1,8
+4,Acute MCA infarct,1,2,,1,4,,2,4,,1,6
+5,Acute PCA infarct,1,2,,1,4,,2,4,,1,6
+6,Agenesis of the Corpus Callosum,2,0,,2,0,,1,2,,1,4
+7,Alzheimer disease,3,0,,3,0,,2,0,,1,2
+8,Amyloid angiopathy,3,0,,1,2,,3,2,,1,4
+9,Anoxic injury,2,0,,1,2,,1,4,,3,4
+10,Arteriovenous malformation,1,2,,2,2,,1,4,,3,4
+11,Calvarium fracture,1,2,,1,4,,1,6,,1,8
+12,Capillary telangiectasia,2,0,,1,2,,1,4,,3,4
+13,Carotid dissection,1,2,,1,4,,2,4,,3,4
+14,Cavernous malformation,1,2,,2,2,,2,2,,2,2
+15,Cavernous sinus thrombosis,3,0,,3,0,,1,2,,1,4
+16,Central neurocytoma,3,0,,3,0,,2,0,,1,2
+17,Cerebral abscess,1,2,,1,4,,3,4,,3,4
+18,Cerebral aneurysm,1,2,,1,4,,2,4,,3,4
+19,Cervical spine fracture,1,2,,1,4,,1,6,,3,6
+20,Chiari 1 malformation,3,0,,1,2,,1,4,,3,4
+21,Chiari 2 malformation,3,0,,2,0,,1,2,,1,4
+22,Colloid cyst,1,2,,3,2,,1,4,,1,6
+23,Craniopharyngioma,3,0,,1,2,,2,2,,1,4
+24,Creutzfeldt-Jakob Disease,3,0,,3,0,,3,0,,1,2
+25,Cryptococcosis,3,0,,3,0,,3,0,,1,2
+26,Cytotoxic lesion of the corpus callosum,3,0,,3,0,,1,2,,1,4
+27,Dense MCA sign,1,2,,1,4,,2,4,,3,4
+28,Developmental venous anomaly,2,0,,2,0,,1,2,,3,2
+29,Diffuse cerebral edema,3,0,,1,2,,1,4,,3,4
+30,Discitis osteomyelitis,3,0,,1,2,,1,4,,3,4
+31,Dural venous sinus thrombosis,1,2,,1,4,,1,6,,3,6
+32,Ectopic posterior pituitary,3,0,,2,0,,1,2,,1,4
+33,Ependymoma,3,0,,3,0,,1,2,,1,4
+34,Epidermoid cyst,3,0,,3,0,,1,2,,1,4
+35,Epidural abscess in the brain,3,0,,2,0,,1,2,,1,4
+36,Epidural abscess in the spine,3,0,,3,0,,2,0,,1,2
+37,Epidural hemorrhage,1,2,,1,4,,1,6,,3,6
+38,Fahr Disease,3,0,,3,0,,1,2,,1,4
+39,Ganglioglioma,3,0,,2,0,,1,2,,1,4
+40,Glioblastoma,2,0,,1,2,,1,4,,1,6
+41,Hemangioblastoma,3,0,,1,2,,1,4,,1,6
+42,Hemorrhagic contusion,1,2,,1,4,,2,4,,1,4
+43,Hemorrhagic transformation of an ischemic infarct,1,2,,1,4,,3,4,,1,6
+44,Heterotopia,3,0,,2,0,,1,2,,1,4
+45,Holoprosencephaly,3,0,,3,0,,3,0,,1,2
+46,HSV encephalitis,2,0,,1,2,,1,4,,1,6
+47,Hypertensive Hemorrhage,1,2,,1,4,,1,6,,1,8
+48,Hypertrophic olivary degeneration,3,0,,3,0,,2,0,,1,2
+49,Idiopathic intracranial hypertension,3,0,,3,0,,1,2,,1,4
+50,Intracranial hypotension,3,0,,3,0,,1,2,,1,4
+51,Intraparenchymal hemorrhage,1,2,,1,4,,3,4,,3,4
+52,Le Fort fracture,2,0,,1,2,,1,4,,1,6
+53,Leukodystrophy,3,0,,3,0,,2,0,,1,2
+54,Lumbar spine fracture,1,2,,1,4,,1,6,,1,8
+55,Mandible fracture,1,2,,1,4,,1,6,,3,6
+56,Medulloblastoma,3,0,,3,0,,1,4,,1,4
+57,Meningioma,2,0,,1,2,,1,4,,1,6
+58,Meningitis,3,0,,1,2,,1,4,,1,6
+59,Mesial temporal sclerosis,3,0,,3,0,,1,2,,1,4
+60,Metastasis to the brain,1,2,,1,4,,1,6,,1,8
+61,Moyamoya disease,3,0,,3,0,,1,2,,1,4
+62,Multiple sclerosis,3,0,,2,0,,1,4,,1,8
+63,Multiple system atrophy,3,0,,3,0,,1,2,,1,4
+64,Neurocysticercosis,3,0,,3,0,,1,2,,1,4
+65,Neurofibromatosis Type 1,3,0,,3,0,,1,2,,2,2
+66,Neurofibromatosis Type 2,3,0,,3,0,,1,2,,2,2
+67,Obstructive hydrocephalus,1,2,,1,4,,1,6,,1,8
+68,Oligodendroglioma,3,0,,3,0,,3,0,,1,2
+69,Orbit fracture,1,2,,1,4,,1,6,,1,8
+70,Pachygyria,3,0,,3,0,,1,2,,1,4
+71,Peritonsillar abscess,3,0,,1,2,,1,4,,,
+72,Persistent Trigeminal Artery,3,0,,3,0,,2,0,,1,2
+73,Pilocytic astrocytoma,3,0,,3,0,,1,2,,1,4
+74,Pituitary adenoma,3,0,,2,0,,1,2,,1,4
+75,Pleomorphic xanthoastrocytoma,3,0,,3,0,,2,0,,1,2
+76,Polymicrogyria,3,0,,3,0,,1,2,,1,4
+77,Posterior reversible encephalopathy syndrome,3,0,,3,0,,1,4,,1,6
+78,Retrobulbar hematoma,3,0,,1,2,,1,4,,1,6
+79,Retropharyngeal abscess,3,0,,1,2,,1,4,,3,4
+80,Sacral insufficiency fracture,3,0,,1,2,,1,4,,1,6
+81,Sarcoidosis,3,0,,3,0,,1,2,,1,4
+82,Schizencephaly,3,0,,3,0,,1,2,,1,4
+83,Septic facet joint,3,0,,3,0,,1,2,,1,4
+84,Spinal epidural hematoma,3,0,,3,0,,1,2,,1,4
+85,sturge-weber syndrome,3,0,,3,0,,1,2,,1,4
+86,Subarachnoid hemorrhage,1,2,,1,4,,1,6,,1,8
+87,Subdural empyema,3,0,,3,0,,1,2,,1,4
+88,Subdural hemorrhage,1,2,,1,4,,1,6,,1,8
+89,Subfalcine herniation,1,2,,1,4,,2,4,,2,4
+90,Temporal bone fracture,2,0,,1,2,,1,4,,1,6
+91,Thoracic spine fracture,1,2,,1,4,,3,4,,1,6
+92,Tonsillar herniation,1,2,,1,4,,2,4,,3,4
+93,Toxoplasmosis,3,0,,3,0,,1,2,,1,4
+94,Transient Global Amnesia,3,0,,2,0,,1,2,,1,4
+95,Transtentorial herniation,1,2,,1,4,,1,6,,2,6
+96,Tuberous sclerosis,3,0,,2,0,,1,2,,1,4
+97,Uncal herniation,1,2,,1,4,,2,4,,2,4
+98,Venous infarct,2,0,,1,2,,3,2,,1,4
+99,vertebral artery dissection,1,2,,1,4,,2,4,,1,6
+100,Vestibular schwannoma,2,0,,1,2,,2,2,,1,4
+101,Wallerian degeneration,3,0,,3,2,,1,4,,3,4
+102,wernicke encephalopathy,3,0,,2,0,,1,2,,1,4

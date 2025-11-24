@@ -1,0 +1,268 @@
+ID,pathology,Y 1 Prio,Y 1 Num Cases,Y 1 Modalities,Y 2 Prio,Y 2 Num Cases,Y 2 Modalities,Y 3 Prio,Y 3 Num Cases,Y 3 Modalities,Y 4 Prio,Y 4 Num Cases,Y 4 Modalities,Y 5 Prio,Y 5 Num Cases,Y 5 Modalities,Y 6 Prio,Y 6 Num Cases,Y 6 Modalities
+1,Abdominal aortic aneurysm rupture,1,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,2,2,CT
+2,Abdominal aortic dissection,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,1,MR,3,3,CT
+3,Abdominal wall endometriotic implant,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+4,Abnormal renal transplant,3,0,CT,3,0,US,3,0,"RF,XA",1,2,"CT,US",3,1,MR,1,3,"CT,US"
+5,Aborting fibroid,3,0,CT,3,0,US,3,0,"RF,XA",3,1,US,2,1,MR,2,2,US
+6,Achalasia,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+7,Active arterial extravasation,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+8,active gastrointestinal bleed,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+9,Acute cholecystitis,1,1,CT,1,1,US,3,0,"RF,XA",1,4,"CT,US",1,2,MR,2,3,"CT,US"
+10,Acute diverticulitis,1,1,CT,3,0,US,3,0,"RF,XA",1,3,CT,3,0,MR,2,4,CT
+11,Acute interstitial edematous pancreatitis,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+12,Acute necrotizing pancreatitis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+13,Acute pyelonephritis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,2,1,MR,2,3,CT
+14,Acute appendicitis,1,2,CT,3,0,US,3,0,"RF,XA",2,3,CT,1,1,MR,3,3,CT
+15,Adenomyosis,3,0,CT,1,1,US,3,0,"RF,XA",2,2,"CT,US",1,1,MR,2,3,"CT,US"
+16,Adrenal adenoma,1,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,3,1,CT
+17,Adrenal cortical carcinoma,3,0,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+18,Adrenal hemorrhage,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+19,Adrenal metastasis,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+20,Afferent loop syndrome,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,3,0,MR,1,3,CT
+21,Anal squamous cell carcinoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,1,1,MR,1,1,CT
+22,Annular pancreas,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,1,MR,2,2,CT
+23,Appendiceal mucocele,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+24,Autoimmune pancreatitis,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,1,MR,2,2,CT
+25,Autosomal dominant polycystic kidney disease,3,1,CT,3,1,US,3,0,"RF,XA",2,3,"CT,US",3,1,MR,2,3,"CT,US"
+26,Band erosion,3,0,CT,3,0,US,1,1,"RF,XA",1,2,"CT,RF,XA",3,0,MR,1,3,"CT,RF,XA"
+27,Band slip,3,0,CT,3,0,US,1,2,"RF,XA",1,3,"RF,XA",3,0,MR,2,4,"RF,XA"
+28,Bartholin gland cyst,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+29,Esophageal stricture,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+30,Biliary hamartomas,1,1,CT,1,1,US,3,0,"RF,XA",3,2,"CT,US",1,1,MR,3,2,"CT,US"
+31,Biliary mucinous cystic neoplasm,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,2,2,CT
+32,Bladder rupture,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+33,budd-chiari syndrome,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,1,2,CT
+34,Calyceal diverticulum,2,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,3,2,CT
+35,Cardiac hepatopathy,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,1,MR,3,1,CT
+36,Cavernous transformation of the portal vein,2,1,CT,2,1,US,3,0,"RF,XA",1,3,"CT,US",1,1,MR,1,4,"CT,US"
+37,Cecal diverticulitis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+38,Cecal volvulus,1,2,"CT,XR",3,0,US,3,0,"RF,XA",1,3,"CT,XR",3,0,MR,3,3,"CT,XR"
+39,Cervical cancer,3,1,CT,3,1,US,3,0,"RF,XA",2,2,"CT,US",1,2,MR,1,3,"CT,US"
+40,Cholangiocarcinoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+41,Choledochal cyst,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,2,MR,2,2,CT
+42,Choledocholithiasis,2,1,CT,2,1,US,3,0,"RF,XA",1,3,"CT,US",1,2,MR,1,4,"CT,US"
+43,Chronic pancreatitis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,3,2,CT
+44,Cirrhosis,1,1,CT,1,1,US,3,0,"RF,XA",2,3,"CT,US",2,1,MR,3,3,"CT,US"
+45,Clear cell renal cell carcinoma,1,1,CT,1,1,US,3,0,"RF,XA",1,2,CT,1,1,MR,3,2,CT
+46,Closed loop small bowel obstruction,1,2,CT,3,0,US,3,0,"RF,XA",1,4,CT,3,0,MR,2,5,CT
+47,Colocolic intussusception,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,3,0,MR,1,2,CT
+48,Colonic adenocarcinoma,1,1,CT,3,0,US,1,1,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+49,crohns enteritis,1,1,CT,3,0,US,3,2,"RF,XA",1,2,CT,1,2,MR,3,2,CT
+50,Deep pelvic endometriosis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,3,MR,3,0,"CT,US"
+51,Deep vein thrombosis,1,1,CT,1,2,US,3,0,"RF,XA",1,3,"CT,US",3,1,MR,2,4,"CT,US"
+52,Desmoid tumor,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,2,1,CT
+53,diagnostic for pregnancy failure,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+54,Ectopic pregnancy,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+55,Emphysematous cystitis,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,1,1,CT
+56,Emphysematous pyelonephritis,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,1,1,CT
+57,Endoleak,3,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,3,3,CT
+58,Endometrial cancer,3,1,CT,3,1,US,3,0,"RF,XA",2,2,"CT,US",2,2,MR,1,3,"CT,US"
+59,Endometrial polyp,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,2,1,MR,2,2,US
+60,Endometrioma,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,1,2,MR,2,3,US
+61,Enteritis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,3,2,CT
+62,Eosinophilic esophagitis,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+63,epididymo-orchitis,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+64,Epiploic appendagitis,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,3,2,CT
+65,Esophageal cancer,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+66,Extra-adrenal pheochromocytoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,2,1,MR,2,1,CT
+67,Femoral hernia,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,1,2,CT
+68,Focal nodular hyperplasia,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+69,fournier gangrene,2,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,2,2,CT
+70,Gallbladder adenomyomatosis,1,1,CT,1,2,US,3,0,"RF,XA",2,4,"CT,US",1,1,MR,3,4,"CT,US"
+71,Gallbladder carcinoma,3,0,CT,3,0,US,3,0,"RF,XA",1,2,"CT,US",1,1,MR,1,3,"CT,US"
+72,Gartner duct cyst,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+73,Gastric cancer,1,1,CT,3,0,US,1,2,"RF,XA",1,3,"CT,RF,XA",1,1,MR,2,4,"CT,RF,XA"
+74,Gastrogastric fistula,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+75,Gastrointestinal stromal tumor,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,2,3,CT
+76,Germ cell tumor,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,2,2,US
+77,Graves disease,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+78,Groove pancreatitis,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,1,MR,1,2,CT
+79,Hashimoto thyroiditis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+80,Hemochromatosis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,1,MR,3,1,"CT,US"
+81,Hemosiderosis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,1,MR,3,1,"CT,US"
+82,Hepatic abscess,1,1,CT,1,1,US,3,0,"RF,XA",2,3,"CT,US",1,1,MR,3,3,"CT,US"
+83,Hepatic adenoma,2,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+84,Hydatid cyst,3,0,CT,3,0,US,3,0,"RF,XA",2,2,"CT,US",1,1,MR,3,2,"CT,US"
+85,Liver laceration,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+86,Hepatocellular carcinoma,2,1,CT,3,0,US,3,0,"RF,XA",1,3,CT,1,2,MR,1,4,CT
+87,Internal carotid artery occlusion,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+88,Internal carotid artery stenosis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+89,Intraductal papillary mucinous neoplasm,2,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+90,Intrapancreatic splenule,2,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+91,Ischemic colitis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+92,IVC leiomyosarcoma,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,2,2,CT
+93,Killian-Jamieson diverticulum,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+94,Large bowel obstruction,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+95,Lumbar hernia,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,3,0,MR,3,1,CT
+96,Malpositioned intrauterine device,3,0,CT,2,1,US,3,0,"RF,XA",2,2,"CT,US",3,0,MR,1,3,"CT,US"
+97,Marginal ulcer,3,0,CT,3,0,US,1,1,"RF,XA",1,3,"CT,RF,XA",3,0,MR,2,4,"CT,RF,XA"
+98,Medullary nephrocalcinosis,2,1,CT,3,1,US,3,0,"RF,XA",2,2,"CT,US",3,0,MR,1,3,"CT,US"
+99,Mesenteric carcinoid,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,1,MR,2,2,CT
+100,Mesenteric hematoma,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,1,1,CT
+101,Metastatic cervical lymphadenopathy,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+102,Mirizzi syndrome,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,2,MR,3,2,"CT,US"
+103,Molar pregnancy,3,0,CT,3,1,US,3,0,"RF,XA",2,1,US,3,0,MR,1,2,US
+104,Congenital uterine anomaly,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,2,1,MR,3,1,US
+105,Myelolipoma,1,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,3,1,CT
+106,Ogilvie syndrome,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,3,2,CT
+107,Omental infarct,2,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,1,1,CT
+108,Ovarian dermoid cyst,1,1,CT,2,1,US,3,0,"RF,XA",1,3,"CT,US",1,1,MR,2,4,"CT,US"
+109,Ovarian epithelial neoplasm,3,1,CT,3,0,US,3,0,"RF,XA",2,1,"CT,US",2,1,MR,2,2,"CT,US"
+110,Ovarian fibroma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,2,1,MR,2,1,US
+111,Ovarian hyperstimulation syndrome,3,0,CT,2,1,US,3,0,"RF,XA",2,2,"CT,US",3,1,MR,2,2,"CT,US"
+112,Ovarian metastases,3,0,CT,3,0,US,3,0,"RF,XA",3,1,"CT,US",2,1,MR,2,2,"CT,US"
+113,Ovarian torsion,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+114,Ovarian vein thrombosis,3,0,CT,3,0,US,3,0,"RF,XA",3,1,CT,3,0,MR,2,1,CT
+115,Pancreatic adenocarcinoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,2,3,CT
+116,Pancreatic mucinous cystadenoma,2,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,1,3,CT
+117,Pancreatic neuroendocrine tumor,2,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,1,3,CT
+118,Pancreatic pseudocyst,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,3,2,CT
+119,Pancreatic serous cystadenoma,2,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,1,3,CT
+120,papillary renal cell carcinoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,1,2,MR,3,2,CT
+121,TI-RADS 5,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+122,Parathyroid adenoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,1,1,US
+123,Pelvic inflammatory disease,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,1,2,CT
+124,Penile fracture,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+125,Perianal abscess,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,3,2,CT
+126,Perianal fistula,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,1,2,MR,3,2,CT
+127,Peritoneal carcinomatosis,1,2,CT,3,0,US,3,0,"RF,XA",2,3,CT,3,1,MR,2,4,CT
+128,Peritoneal inclusion cyst,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+129,Pheochromocytoma,3,0,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+130,Placenta accreta spectrum,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+131,Pneumatosis,1,2,"CT,XR",3,0,US,3,0,"RF,XA",1,3,"CT,XR",3,0,MR,3,3,"CT,XR"
+132,Polycystic ovarian syndrome,3,0,CT,2,1,US,3,0,"RF,XA",2,2,US,3,0,MR,2,2,US
+133,Porcelain gallbladder,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,3,2,CT
+134,Portal vein thrombosis,2,1,CT,2,1,US,3,0,"RF,XA",1,3,"CT,US",1,1,MR,2,4,"CT,US"
+135,Primary sclerosing cholangitis,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,2,MR,3,2,"CT,US"
+136,Prostatic abscess,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,3,1,MR,3,1,CT
+137,Pseudoaneurysm,3,1,CT,3,1,US,3,0,"RF,XA",2,2,"CT,US",3,0,MR,2,3,"CT,US"
+138,Pseudomembranous colitis,1,2,"CT,XR",3,0,US,3,0,"RF,XA",1,3,"CT,XR",3,0,MR,3,3,"CT,XR"
+139,pseudomyxoma peritonei,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,2,2,CT
+140,Rectal cancer,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,1,2,MR,3,2,CT
+141,Rectal gastrointestinal stromal tumor,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,1,1,MR,1,1,CT
+142,Rectus sheath hematoma,2,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,1,2,CT
+143,Recurrent pyogenic cholangitis,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,1,1,MR,1,2,CT
+144,Reflux esophagitis,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+145,Renal abscess,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,1,MR,2,1,CT
+146,Renal angiomyolipoma,1,1,CT,1,1,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+147,Renal infarct,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,2,1,MR,3,3,CT
+148,Renal lymphoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,3,1,MR,3,1,CT
+149,Renal laceration,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,3,3,CT
+150,Retained products of conception,3,0,CT,2,1,US,3,0,"RF,XA",1,2,US,3,0,MR,2,3,US
+151,Retroperitoneal fibrosis,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,2,2,CT
+152,Retroperitoneal hematoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+153,Retroperitoneal liposarcoma,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,2,1,MR,2,2,CT
+154,Retroperitoneal lymphoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,2,3,CT
+155,Sigmoid volvulus,1,2,"CT,XR",3,0,US,3,0,"RF,XA",1,3,"CT,XR",3,0,MR,3,3,"CT,XR"
+156,Skene gland cyst,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",3,1,MR,3,1,"CT,US"
+157,Small bowel adenocarcinoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+158,Small bowel lymphoma,3,0,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,2,MR,2,3,CT
+159,Small bowel neuroendocrine tumor,3,0,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+160,Small bowel obstruction,1,3,"CT,XR",3,0,US,3,0,"RF,XA",1,5,"CT,XR",3,0,MR,2,6,"CT,XR"
+161,Solid pseudopapillary tumor of the pancreas,2,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,1,3,CT
+162,Spermatocele,3,0,CT,2,1,US,3,0,"RF,XA",2,1,US,3,0,MR,2,1,US
+163,Splenic abscess,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,1,2,CT
+164,Splenic infarct,1,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,1,1,MR,3,2,CT
+165,Splenic lymphoma,3,0,CT,3,0,US,3,0,"RF,XA",2,1,CT,1,1,MR,1,2,CT
+166,Splenic laceration,1,1,CT,3,0,US,3,0,"RF,XA",1,3,CT,3,0,MR,2,4,CT
+167,Subclavian steal,3,0,CT,3,0,US,3,0,"RF,XA",3,0,US,3,0,MR,3,1,US
+168,Suspicious for pregnancy failure,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+169,Schatzki ring,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+170,Testicular epidermoid cyst,3,0,CT,3,1,US,3,0,"RF,XA",3,1,US,3,0,MR,2,1,US
+171,Testicular infarct,3,0,CT,2,1,US,3,0,"RF,XA",2,1,US,3,0,MR,2,1,US
+172,Testicular lymphoma,3,0,CT,3,1,US,3,0,"RF,XA",3,1,US,3,0,MR,2,1,US
+173,Testicular torsion,3,0,CT,1,1,US,3,0,"RF,XA",1,2,US,3,0,MR,1,3,US
+174,Thoracic outlet syndrome,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,2,1,MR,3,1,CT
+175,typhlitis,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,3,0,MR,2,3,CT
+176,Ulcerative colitis,1,1,CT,3,0,US,1,1,"RF,XA",1,3,"CT,RF,XA",1,1,MR,3,3,"CT,RF,XA"
+177,Urachal adenocarcinoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,CT,2,1,MR,2,1,CT
+178,Ureteropelvic junction obstruction,2,1,CT,3,0,US,3,0,"RF,XA",2,2,"CT,US",3,1,MR,2,3,"CT,US"
+179,Urethral diverticulum,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+180,Urine leak,3,1,CT,3,0,US,3,0,"RF,XA",2,2,CT,3,0,MR,1,2,CT
+181,Urothelial carcinoma,1,1,CT,3,0,US,3,0,"RF,XA",1,2,CT,1,1,MR,2,3,CT
+182,Uterine arteriovenous malformation,3,0,CT,3,0,US,3,0,"RF,XA",2,1,US,2,1,MR,1,2,US
+183,Uterine leiomyosarcoma,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",2,1,MR,3,1,"CT,US"
+184,Wandering spleen,3,0,CT,3,0,US,3,0,"RF,XA",1,1,CT,3,0,MR,2,2,CT
+185,Xanthogranulomatous pyelonephritis,3,1,CT,3,0,US,3,0,"RF,XA",2,1,CT,3,0,MR,3,0,CT
+186,Zenker diverticulum,3,0,CT,3,0,US,1,2,"RF,XA",1,2,"RF,XA",3,0,MR,2,3,"RF,XA"
+187,hepatic steatosis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+188,splenomegaly,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+189,uterine leiomyoma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+190,renal calculi,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+191,ureteral calculi,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+192,PI-RADS 1,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+193,PI-RADS 2,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+194,PI-RADS 3,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+195,PI-RADS 4,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+196,PI-RADS 5,3,0,CT,3,0,US,3,0,"RF,XA",3,0,"CT,US",1,3,MR,3,0,"CT,US"
+197,thyroiditis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+198,abscess,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+199,hematoma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+200,adenocarcinoma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+201,lymphoma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+202,metastases,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+203,intrauterine device,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+204,trauma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+205,pancreatitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+206,aneurysm,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+207,diverticulum,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+208,hydronephrosis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+209,ovarian cyst,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+210,gallstone,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+211,pancreatic cyst,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+212,lymphadenopathy,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+213,reflux,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+214,cholecystitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+215,diverticulosis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+216,cyst,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+217,sludge,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+218,hydrocele,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+219,testicular cyst,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+220,cellulitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+221,hemangioma,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+222,hepatic cyst,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+223,ileus,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+224,polyp,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+225,nodule,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+226,Duodenal diverticulum,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+227,Gastric fundal diverticulum,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+228,Colonic diverticulosis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+229,TI-RADS 4,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+230,TI-RADS 3,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+231,TI-RADS 2,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+232,TI-RADS 1,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+233,dissection,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+234,normal renal transplant,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+235,enteroenteric intussusception,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+236,inguinal hernia,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+237,umbilical hernia,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+238,urachal remnant,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+239,hepatomegaly,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+240,fatty infiltration of the pancreas,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+241,fatty atrophy of the pancreas,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+242,mass,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+243,dilated bowel,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+244,stercoral proctitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+245,echotexture,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+246,colitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+247,hiatal hernia,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+248,ectatic,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+249,prostatomegaly,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+250,prostatic enlargement,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+251,cystitis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+252,fibrosis,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+253,colovesical fistula,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+254,air in the bladder,0,0,,0,0,,0,0,,0,0,,0,0,,0,0,
+255,testicular microlithiasis,3,0,CT,3,1,US,3,0,"RF,XA",2,1,US,3,0,MR,2,1,US
+256,systemic sclerosis,3,0,CT,3,0,US,1,2,"RF,XA",2,2,"RF,XA",3,0,MR,2,2,"RF,XA"
+257,celiac disease,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,2,1,"RF,XA"
+258,esophageal web,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+259,esophageal varices,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+260,tracheoesophageal fistula,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+261,malpositioned gastrostomy tube,3,0,CT,3,0,US,2,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+262,postoperative anastomotic leak,3,0,CT,3,0,US,1,1,"RF,XA",1,2,"RF,XA",3,0,MR,2,2,"RF,XA"
+263,impacted esophageal foreign body,3,0,CT,3,0,US,2,1,"RF,XA",3,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+264,esophageal traction diverticulum,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+265,epiphrenic esophageal diverticulum,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"
+266,diffuse esophageal spasm,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,2,1,"RF,XA"
+267,infectious esophagitis,3,0,CT,3,0,US,1,1,"RF,XA",2,1,"RF,XA",3,0,MR,3,1,"RF,XA"

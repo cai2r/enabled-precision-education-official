@@ -1,0 +1,181 @@
+﻿pathology,exclude
+achondroplasia,0
+acute fracture,1
+adenoid hypertrophy,0
+agenesis of the corpus callosum,0
+amniotic band,0
+aneurysmal bone cyst,0
+anomalous pancreaticobiliary junction,0
+anterior mediastinal mass,0
+acute appendicitis,0
+asphyxiating thoracic dystrophy,0
+pulmonary atelectasis,1
+atrophy,1
+atypical pneumonia,0
+autosomal recessive polycystic kidney disease,0
+bicornuate uterus,0
+blount disease,0
+bone bar,0
+bone metastases,0
+bowing fracture,0
+bronchopulmonary foregut malformation,0
+canal of nuck hernia,0
+cephalohematoma,0
+choledochal cyst,0
+chondroblastoma,0
+complex pleural effusion,0
+congenital adrenal hyperplasia,0
+congenital diaphragmatic hernia,0
+congenital deformity of foot,0
+congenital lobar emphysema,0
+congenital megaureter,0
+congenital radioulnar synostosis,0
+craniosynostosis,0
+croup,0
+cyst,1
+cystic fibrosis,0
+cystic pulmonary airway malformation,0
+developmental dysplasia of the hip,0
+dilated bowel,0
+discoid meniscus,0
+distal bowel obstruction,0
+distal humeral epiphyseal separation,0
+duodenal atresia,0
+duodenal web,0
+duplex collecting system,0
+duplication cyst,0
+dysostosis multiplex,0
+ebstein anomaly,0
+edema,1
+effusion,1
+esophageal atresia,0
+ewing sarcoma,0
+osteochondroma,1
+fallopian tube torsion,0
+fibromatosis colli,0
+fibrous dysplasia,0
+foreign body aspiration,0
+coronoid process fracture,0
+medial humeral epicondyle fracture,0
+freiberg infraction,0
+germinal matrix hemorrhage grade 1-2,0
+germinal matrix hemorrhage grade 3-4,0
+vesicoureteral reflux grade 2,0
+vesicoureteral reflux grade 3,0
+vesicoureteral reflux grade 4,0
+greenstick fracture,0
+hemangioma,0
+hematoma,1
+henoch‑schonlein purpura,0
+hepatoblastoma,0
+hernia,1
+heterotaxy syndrome,0
+hip joint effusion,0
+hirschsprung disease,0
+horseshoe kidney,0
+hutch diverticulum,0
+hybrid bone lesion,0
+hydrometrocolpos,0
+hypertrophic pyloric stenosis,0
+ileal atresia,0
+ileocolic intussusception,0
+ileus,1
+ingestion,1
+inguinal hernia,0
+interstitial,1
+jejunal atresia,0
+joint effusion,1
+juvenile idiopathic arthritis,0
+kohler disease,0
+langerhans cell histiocytosis,0
+lateral humeral condyle fracture,0
+legg‑calve‑perthes disease,0
+hepatic hemangioma,0
+lymphatic malformation,0
+intestinal malrotation,0
+meconium aspiration syndrome,0
+meconium ileus,0
+meconium peritonitis,0
+midgut volvulus,0
+monteggia fracture‑dislocation,0
+multicystic dysplastic kidney,0
+multifocal osteomyelitis,0
+multiple hereditary exostoses,0
+mycoplasma pneumonia,0
+necrotizing pneumonia,0
+neonatal adrenal hemorrhage,0
+neonatal pneumothorax,0
+nephroblastomatosis,0
+nephrocalcinosis,0
+neuroblastoma,0
+neurofibromatosis type 1,0
+neurofibromatosis type 2,0
+non‑accidental trauma,0
+non‑ossifying fibroma,0
+osgood‑schlatter disease,0
+osteochondritis dissecans,0
+osteogenesis imperfecta,0
+osteomyelitis,0
+osteopetrosis,0
+osteosarcoma,0
+ovarian dermoid cyst,0
+ovarian torsion,0
+pectus excavatum,0
+periventricular leukomalacia,0
+pleural effusion,1
+plexiform neurofibroma,0
+pneumatosis intestinalis,0
+pneumomediastinum,0
+pneumonia,1
+pneumoperitoneum,0
+pneumothorax,1
+portal venous gas,0
+posterior mediastinal mass,0
+posterior urethral valves,0
+premature lung disease,0
+proximal tibial metaphyseal buckle fracture,0
+pulmonary interstitial emphysema,0
+reflux,1
+reflux nephropathy,0
+renal agenesis,0
+rhabdomyosarcoma,0
+rickets,0
+round pneumonia,0
+sacral agenesis,0
+salter‑harris type 1 fracture,0
+salter‑harris type 2 fracture,0
+salter‑harris type 3 fracture,0
+salter‑harris type 4 fracture,0
+septate uterus,0
+pulmonary sequestration,0
+shunt vascularity,0
+slipped capital femoral epiphysis,0
+small bowel intussusception,0
+small left colon,0
+spermatic cord torsion,0
+spondylolysis,0
+subgaleal hematoma,0
+supracondylar fracture,0
+surfactant deficiency,0
+tarsal coalition,0
+in utero testicular torsion,0
+testicular torsion,0
+testicular neoplasm,0
+tethered cord syndrome,0
+tetralogy of fallot,0
+thyroglossal duct cyst,0
+tillaux fracture,0
+toddler fracture,0
+torsion of testicular appendage,0
+torsion,1
+transient tachypnea of the newborn,0
+triplane fracture,0
+unicameral bone cyst,0
+ureterocele,0
+ureteropelvic junction obstruction,0
+congenital uterine anomaly,0
+vacterl,0
+vascular ring,0
+venous malformation,0
+midgut volvulus,1
+wilms tumor,0

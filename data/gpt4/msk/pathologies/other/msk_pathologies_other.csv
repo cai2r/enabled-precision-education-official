@@ -1,0 +1,181 @@
+﻿pathology,exclude
+achilles tendon tear,0
+acl reconstruction with arthrofibrosis,0
+acl reconstruction graft,1
+acromioclavicular separation,0
+adhesive capsulitis,0
+allograft,1
+ankylosing spondylitis,0
+anterior cruciate ligament tear,0
+anterior glenohumeral dislocation,0
+anterior longitudinal ligament ossification,1
+arthrodesis,1
+arthropathy,1
+arthroplasty,1
+arthroplasty with osteolysis or loosening,0
+baker cyst,0
+bankart fracture,0
+baxter neuropathy,0
+biceps,1
+biceps subluxation,0
+biceps tear,0
+bipartite patella,0
+bisphosphonate fracture,0
+brown tumor,0
+bucket handle meniscal tear,0
+burst fracture,0
+calcaneonavicular coalition,0
+calcaneus fracture,0
+calcific tendinitis tendinosis,0
+calcium pyrophosphate deposition disease,0
+carpal boss,0
+carpal dislocation,0
+carpal tunnel syndrome,0
+cellulitis,0
+chondral degeneration fissures,1
+chondrocalcinosis,1
+chondroid,1
+chondrosarcoma,0
+complete rotator cuff tear,0
+compression fracture,0
+contusion,1
+cubital tunnel syndrome,0
+de quervain tenosynovitis,0
+dermatomyositis,0
+diffuse idiopathic skeletal hyperostosis,0
+discitis,0
+discoid meniscus,0
+dislocated total hip arthroplasty,0
+distal radius fracture,0
+elastofibroma dorsi,0
+enchondroma,0
+enthesopathy,1
+epicondylitis,0
+erosive osteoarthritis,0
+femoroacetabular impingement,0
+fibrous dysplasia,0
+fracture,1
+fracture nonunion,0
+freiberg infraction,0
+fusion,1
+gamekeeper thumb,0
+girdlestone procedure,0
+glomus tumor,0
+gout,0
+greater tuberosity fracture,0
+haglund syndrome,0
+healing fracture,1
+osseous hemangioma,0
+heterotopic ossification,1
+hill‑sachs deformity,0
+hip dysplasia,0
+hypertrophic osteoarthropathy,0
+iliotibial band syndrome,0
+impingement,1
+insufficiency,1
+intertrochanteric fracture,0
+intra‑articular fracture,0
+intraarticular body,1
+intraosseous,1
+intraosseous abscess,0
+ischiofemoral impingement,0
+joint effusion,1
+labrum tear,0
+lateral meniscal tear,0
+ligament repair,1
+lipoma,0
+lipoma arborescens,1
+liposarcoma,0
+lisfranc fracture,0
+lunotriquetral coalition,0
+systemic lupus erythematosus arthropathy,0
+madelung deformity,0
+maisonneuve fracture,0
+mallet finger,0
+medial collateral ligament tear,0
+medial gastrocnemius tear strain,0
+medial meniscal tear,0
+medial patellofemoral ligament tear,1
+melorheostosis,0
+meniscus root tear,0
+morel‑lavallee lesion,0
+morton neuroma,0
+multiple myeloma,0
+muscle tear strain,1
+myositis ossificans,0
+necrotizing fasciitis,0
+neuropathic arthropathy,0
+non‑ossifying fibroma,0
+open fracture,0
+orif,1
+osteoarthritis,1
+osteochondral,1
+osteochondral injury,0
+osteochondroma,0
+osteoid osteoma,0
+osteolysis,1
+osteomalacia,0
+osteomyelitis,0
+osteonecrosis,0
+osteosarcoma,0
+osteotomy,1
+paget disease,0
+paralabral cyst,0
+parameniscal cyst,0
+parosteal osteosarcoma,0
+parsonage‑turner syndrome,0
+partial rotator cuff tear,0
+patellar dislocation,0
+patellar tendon tear,0
+pathologic fracture,0
+pelvic ring fracture,0
+peripheral nerve sheath tumor,0
+periprosthetic fracture,0
+peroneus brevis split tear,0
+pigmented villonodular synovitis,0
+plantar fasciitis,0
+plantar plate tear,0
+polyethylene liner wear,0
+posterior cruciate ligament tear,0
+posterior glenohumeral dislocation,0
+ossification of the posterior longitudinal ligament,0
+posterior tibial tendon tear,0
+Pott disease,0
+psoriatic arthritis,0
+quadriceps tendon tear,0
+radial meniscal tear,0
+renal osteodystrophy,0
+rheumatoid arthritis,0
+rotator cuff atrophy,1
+sarcoma,1
+scaphoid fracture with avascular necrosis,0
+scapholunate advanced collapse,0
+scleroderma,0
+segond fracture,0
+septic arthritis,0
+sickle cell disease,0
+soft tissue abscess,0
+soft tissue hematoma,1
+soft tissue swelling,1
+spondylolisthesis,0
+spondylolysis,0
+spondylosis,1
+stener lesion,0
+stress fracture,0
+stress reaction,1
+stress reaction,1
+stress response,1
+subchondral insufficiency fracture,0
+subluxation,1
+synovial osteochondromatosis,0
+synovial sarcoma,0
+talocalcaneal coalition,0
+tear,1
+strain,1
+tendinosis,1
+tendon repair,1
+tendinopathy,1
+tenosynovitis,1
+triangular fibrocartilage complex tear,0
+triceps tendon tear,0
+trimalleolar fracture,0

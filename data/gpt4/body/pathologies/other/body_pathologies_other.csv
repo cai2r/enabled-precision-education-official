@@ -1,0 +1,267 @@
+﻿pathology,exclude
+abdominal aortic aneurysm rupture,0
+abdominal aortic dissection,0
+abdominal wall endometriotic implant,0
+abnormal renal transplant,0
+aborting fibroid,0
+abscess,1
+achalasia,0
+active arterial extravasation,0
+active gastrointestinal bleed,0
+acute appendicitis,0
+acute cholecystitis,0
+acute diverticulitis,0
+acute interstitial edematous pancreatitis,0
+acute necrotizing pancreatitis,0
+acute pyelonephritis,0
+adenocarcinoma,1
+adenomyosis,0
+adrenal adenoma,0
+adrenal cortical carcinoma,0
+adrenal hemorrhage,0
+adrenal metastasis,0
+afferent loop syndrome,0
+air in the bladder,1
+anal squamous cell carcinoma,0
+aneurysm,1
+annular pancreas,0
+appendiceal mucocele,0
+autoimmune pancreatitis,0
+autosomal dominant polycystic kidney disease,0
+band erosion,0
+band slip,0
+bartholin gland cyst,0
+biliary hamartomas,0
+biliary mucinous cystic neoplasm,0
+bladder rupture,0
+budd-chiari syndrome,0
+calyceal diverticulum,0
+cardiac hepatopathy,0
+cavernous transformation of the portal vein,0
+cecal diverticulitis,0
+cecal volvulus,0
+celiac disease,0
+cellulitis,1
+cervical cancer,0
+cholangiocarcinoma,0
+cholecystitis,1
+choledochal cyst,0
+choledocholithiasis,0
+chronic pancreatitis,0
+cirrhosis,0
+clear cell renal cell carcinoma,0
+closed loop small bowel obstruction,0
+colitis,1
+colocolic intussusception,0
+colonic adenocarcinoma,0
+colonic diverticulosis,1
+colovesical fistula,1
+congenital uterine anomaly,0
+crohns enteritis,0
+cyst,1
+cystitis,1
+deep pelvic endometriosis,0
+deep vein thrombosis,0
+desmoid tumor,0
+diagnostic for pregnancy failure,0
+diffuse esophageal spasm,0
+dilated bowel,1
+dissection,1
+diverticulosis,1
+diverticulum,1
+duodenal diverticulum,1
+echotexture,1
+ectatic,1
+ectopic pregnancy,0
+emphysematous cystitis,0
+emphysematous pyelonephritis,0
+endoleak,0
+endometrial cancer,0
+endometrial polyp,0
+endometrioma,0
+enteritis,0
+enteroenteric intussusception,1
+eosinophilic esophagitis,0
+epididymo‑orchitis,0
+epiphrenic esophageal diverticulum,0
+epiploic appendagitis,0
+esophageal cancer,0
+esophageal stricture,0
+esophageal traction diverticulum,0
+esophageal varices,0
+esophageal web,0
+extra‑adrenal pheochromocytoma,0
+fatty atrophy of the pancreas,1
+fatty infiltration of the pancreas,1
+femoral hernia,0
+fibrosis,1
+focal nodular hyperplasia,0
+fournier gangrene,0
+gallbladder adenomyomatosis,0
+gallbladder carcinoma,0
+gallstone,1
+gartner duct cyst,0
+gastric cancer,0
+gastric fundal diverticulum,1
+gastrogastric fistula,0
+gastrointestinal stromal tumor,0
+germ cell tumor,0
+graves disease,0
+groove pancreatitis,0
+hashimoto thyroiditis,0
+hemangioma,1
+hematoma,1
+hemochromatosis,0
+hemosiderosis,0
+hepatic abscess,0
+hepatic adenoma,0
+hepatic cyst,1
+hepatic steatosis,1
+hepatocellular carcinoma,0
+hepatomegaly,1
+hiatal hernia,1
+hydatid cyst,0
+hydrocele,1
+hydronephrosis,1
+ileus,1
+impacted esophageal foreign body,0
+infectious esophagitis,0
+inguinal hernia,1
+internal carotid artery occlusion,0
+internal carotid artery stenosis,0
+intraductal papillary mucinous neoplasm,0
+intrapancreatic splenule,0
+intrauterine device,1
+ischemic colitis,0
+ivc leiomyosarcoma,0
+killian-jamieson diverticulum,0
+large bowel obstruction,0
+liver laceration,0
+lumbar hernia,0
+lymphadenopathy,1
+lymphoma,1
+malpositioned gastrostomy tube,0
+malpositioned intrauterine device,0
+marginal ulcer,0
+mass,1
+medullary nephrocalcinosis,0
+mesenteric carcinoid,0
+mesenteric hematoma,0
+metastases,1
+metastatic cervical lymphadenopathy,0
+mirizzi syndrome,0
+molar pregnancy,0
+myelolipoma,0
+nodule,1
+normal renal transplant,1
+ogilvie syndrome,0
+omental infarct,0
+ovarian cyst,1
+ovarian dermoid cyst,0
+ovarian epithelial neoplasm,0
+ovarian fibroma,0
+ovarian hyperstimulation syndrome,0
+ovarian metastases,0
+ovarian torsion,0
+ovarian vein thrombosis,0
+pancreatic adenocarcinoma,0
+pancreatic cyst,1
+pancreatic mucinous cystadenoma,0
+pancreatic neuroendocrine tumor,0
+pancreatic pseudocyst,0
+pancreatic serous cystadenoma,0
+pancreatitis,1
+papillary renal cell carcinoma,0
+parathyroid adenoma,0
+pelvic inflammatory disease,0
+penile fracture,0
+perianal abscess,0
+perianal fistula,0
+peritoneal carcinomatosis,0
+peritoneal inclusion cyst,0
+pheochromocytoma,0
+pi‑rads 1,1
+pi‑rads 2,1
+pi‑rads 3,1
+pi‑rads 4,1
+pi‑rads 5,0
+placenta accreta spectrum,0
+pneumatosis,0
+polycystic ovarian syndrome,0
+polyp,1
+porcelain gallbladder,0
+portal vein thrombosis,0
+postoperative anastomotic leak,0
+primary sclerosing cholangitis,0
+prostatic abscess,0
+prostatic enlargement,1
+prostatomegaly,1
+pseudoaneurysm,0
+pseudomembranous colitis,0
+pseudomyxoma peritonei,0
+rectal cancer,0
+rectal gastrointestinal stromal tumor,0
+rectus sheath hematoma,0
+recurrent pyogenic cholangitis,0
+reflux esophagitis,0
+renal abscess,0
+renal angiomyolipoma,0
+renal calculi,1
+renal infarct,0
+renal laceration,0
+renal lymphoma,0
+retained products of conception,0
+retroperitoneal fibrosis,0
+retroperitoneal hematoma,0
+retroperitoneal liposarcoma,0
+retroperitoneal lymphoma,0
+schatzki ring,0
+sigmoid volvulus,0
+skene gland cyst,0
+sludge,1
+small bowel adenocarcinoma,0
+small bowel lymphoma,0
+small bowel neuroendocrine tumor,0
+small bowel obstruction,0
+solid pseudopapillary tumor of the pancreas,0
+spermatocele,0
+splenic abscess,0
+splenic infarct,0
+splenic laceration,0
+splenic lymphoma,0
+splenomegaly,1
+stercoral proctitis,1
+subclavian steal,0
+suspicious for pregnancy failure,0
+systemic sclerosis,0
+testicular cyst,1
+testicular epidermoid cyst,0
+testicular infarct,0
+testicular lymphoma,0
+testicular microlithiasis,0
+testicular torsion,0
+thoracic outlet syndrome,0
+thyroiditis,1
+ti‑rads 1,1
+ti‑rads 2,1
+ti‑rads 3,1
+ti‑rads 4,1
+ti‑rads 5,0
+tracheoesophageal fistula,0
+trauma,1
+typhlitis,0
+ulcerative colitis,0
+umbilical hernia,1
+urachal adenocarcinoma,0
+urachal remnant,1
+ureteral calculi,1
+ureteropelvic junction obstruction,0
+urethral diverticulum,0
+urine leak,0
+urothelial carcinoma,0
+uterine arteriovenous malformation,0
+uterine leiomyoma,1
+uterine leiomyosarcoma,0
+wandering spleen,0
+xanthogranulomatous pyelonephritis,0
+zenker diverticulum,0

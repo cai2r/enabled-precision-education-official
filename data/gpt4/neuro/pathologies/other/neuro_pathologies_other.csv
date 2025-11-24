@@ -1,0 +1,116 @@
+﻿pathology,exclude
+acute aca infarct,0
+acute brainstem infarct,0
+acute cerebellar infarct,0
+acute mca infarct,0
+acute pca infarct,0
+agenesis of the corpus callosum,0
+alzheimer disease,0
+amyloid angiopathy,0
+anoxic injury,0
+arteriovenous malformation,0
+calvarium fracture,0
+capillary telangiectasia,0
+carotid dissection,0
+cavernous malformation,0
+cavernous sinus thrombosis,0
+central neurocytoma,0
+cerebral abscess,0
+cerebral aneurysm,0
+cervical spine fracture,0
+chiari 1 malformation,0
+chiari 2 malformation,0
+chronic microvascular ischemic disease,0
+colloid cyst,0
+craniopharyngioma,0
+creutzfeldt-jakob disease,0
+cryptococcosis,0
+cytotoxic lesion of the corpus callosum,0
+dense mca sign,0
+developmental venous anomaly,0
+diffuse cerebral edema,0
+disc,1
+discitis osteomyelitis,0
+dural venous sinus thrombosis,0
+ectopic posterior pituitary,0
+encephalitis,0
+encephalomalacia,1
+ependymoma,0
+epidermoid cyst,0
+epidural abscess in the brain,0
+epidural abscess in the spine,0
+epidural hemorrhage,0
+facet joint,1
+fahr disease,0
+fracture,1
+ganglioglioma,0
+glioblastoma,0
+hemangioblastoma,0
+hemorrhagic contusion,0
+hemorrhagic transformation of an ischemic infarct,0
+heterotopia,0
+holoprosencephaly,0
+hsv encephalitis,0
+hydrocephalus,1
+hypertensive hemorrhage,0
+hypertrophic olivary degeneration,0
+idiopathic intracranial hypertension,0
+infarct,1
+intracranial hypotension,0
+intraparenchymal hemorrhage,0
+le fort fracture,0
+leukodystrophy,0
+lumbar spine fracture,0
+mandible fracture,0
+medulloblastoma,0
+meningioma,0
+meningitis,0
+mesial temporal sclerosis,0
+metastasis,0
+metastasis to the brain,0
+moyamoya disease,0
+multiple sclerosis,0
+multiple system atrophy,0
+myelomalacia,1
+neurocysticercosis,0
+neurofibromatosis type 1,0
+neurofibromatosis type 2,0
+obstructive hydrocephalus,0
+oligodendroglioma,0
+orbit fracture,0
+pachygyria,0
+peritonsillar abscess,0
+persistent trigeminal artery,0
+pilocytic astrocytoma,0
+pituitary adenoma,0
+pleomorphic xanthoastrocytoma,0
+polymicrogyria,0
+posterior reversible encephalopathy syndrome,0
+retrobulbar hematoma,0
+retropharyngeal abscess,0
+sacral insufficiency fracture,0
+sarcoidosis,0
+schwannoma,1
+schizencephaly,0
+septic facet joint,0
+spinal epidural hematoma,0
+sturge-weber syndrome,0
+subarachnoid hemorrhage,0
+subdural empyema,0
+subdural hemorrhage,0
+subfalcine herniation,0
+temporal bone fracture,0
+thoracic spine fracture,0
+tonsillar herniation,0
+toxoplasmosis,0
+transient global amnesia,0
+transtentorial herniation,0
+tuberous sclerosis,0
+uncal herniation,0
+venous infarct,0
+vertebral,1
+vertebral artery dissection,0
+vestibular schwannoma,0
+wallerian degeneration,0
+wernicke encephalopathy,0
+zmc fracture,0

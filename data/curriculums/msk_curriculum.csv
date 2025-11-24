@@ -1,0 +1,166 @@
+ID,pathology,Y 1 Prio,Y 1 Num Cases,Y 1 Modalities,Y 2 Prio,Y 2 Num Cases,Y 2 Modalities,Y 3 Prio,Y 3 Num Cases,Y 3 Modalities
+1,Achilles tendon tear,3,0,MR,2,2,MR,1,2,MR
+2,acl reconstruction with arthrofibrosis,3,0,MR,2,1,MR,1,2,MR
+3,acl reconstruction graft,0,0,,0,0,,0,0,
+4,acromioclavicular separation,2,1,CR,2,2,"CR, CT, MR",2,3,"CR, CT, MR"
+5,adhesive capsulitis,3,0,MR,1,2,MR,2,4,MR
+6,allograft,0,0,,0,0,,0,0,
+7,ankylosing spondylitis,1,2,CR,2,3,"CR, CT, MR",2,4,"CR, CT, MR"
+8,anterior cruciate ligament tear,3,0,MR,1,3,MR,2,5,MR
+9,Anterior glenohumeral dislocation,2,2,CR,2,2,"CT, MR",2,5,"CT, MR"
+10,anterior longitudinal ligament ossification,0,0,,0,0,,0,0,
+11,arthrodesis,0,0,,0,0,,0,0,
+12,arthropathy,0,0,,0,0,,0,0,
+13,arthroplasty,0,0,,0,0,,0,0,
+14,arthroplasty with osteolysis or loosening,1,1,CR,1,1,"CT, MR",2,3,"CT, MR"
+15,baker cyst,3,0,MR,1,2,MR,2,3,MR
+16,bankart fracture,1,1,CR,1,1,"CT, MR",2,2,"CT, MR"
+17,baxter neuropathy,3,0,MR,3,0,MR,2,1,MR
+18,biceps subluxation,3,0,MR,1,1,MR,2,2,MR
+19,biceps tear,3,0,MR,2,1,MR,1,2,MR
+20,bipartite patella,2,1,CR,2,2,CR ,3,3,CR 
+21,Bisphosphonate fracture,1,1,CR,2,2,"CR, CT, MR",2,1,MR
+22,Brown tumor,1,1,CR,2,1,"CT, MR",3,2,"CT, MR"
+23,Bucket handle meniscal tear,3,0,MR,1,1,MR,2,3,MR
+24,burst fracture,2,1,CR,1,1,"CT, MR",2,2,"CT, MR"
+25,calcaneonavicular coalition,3,0,CR,3,0,"CR, CT, MR",2,1,"CR, CT, MR"
+26,calcaneus fracture,2,1,CR,3,0,"CT, MR",2,1,"CT, MR"
+27,calcific tendinitis tendinosis,2,2,CR,2,1,"CT, MR",2,3,"CT, MR"
+28,calcium pyrophosphate deposition disease,3,0,CR,1,1,CR,3,2,CR
+29,Carpal boss,3,0,CR,3,0,CR,2,1,CR
+30,Carpal dislocation,1,1,CR,2,2,CR,2,3,CR
+31,Carpal tunnel syndrome,3,0,MR,3,0,MR,1,1,MR
+32,cellulitis,3,0,MR,1,2,"CT, MR",2,3,"CT, MR"
+33,chondral degeneration fissures,0,0,,0,0,,0,0,
+34,Chondrocalcinosis,0,0,,0,0,,0,0,
+35,Chondrosarcoma,1,1,CR,1,1,"CT, MR",2,3,"CT, MR"
+36,Complete Rotator cuff tear,3,0,MR,1,2,MR,2,4,MR
+37,compression fracture,1,2,CR,2,2,"CT, MR",2,4,"CT, MR"
+38,contusion,0,0,,0,0,,0,0,
+39,Cubital tunnel syndrome,3,0,MR,2,1,MR,2,2,MR
+40,de quervain tenosynovitis,3,0,MR,2,1,MR,1,2,MR
+41,Dermatomyositis,1,1,CR,3,2,"CR, CT, MR",3,2,"CR, CT, MR"
+42,Diffuse idiopathic skeletal hyperostosis,2,1,CR,2,2,"CR, CT, MR",2,3,"CR, CT, MR"
+43,Discitis,2,1,CR,1,2,"CT, MR",1,4,"CT, MR"
+44,discoid meniscus,3,0,MR,1,2,MR,2,3,MR
+45,Dislocated total hip arthroplasty,1,1,CR,2,2,CR,3,3,CR
+46,distal radius fracture,2,3,CR,2,5,"CR, CT, MR",2,8,"CR, CT, MR"
+47,Elastofibroma dorsi,3,0,MR,2,1,MR,2,2,MR
+48,Enchondroma,2,2,CR,2,4,"CR, CT, MR",2,6,"CR, CT, MR"
+49,enthesopathy,0,0,,0,0,,0,0,
+50,Epicondylitis,3,0,MR,2,1,MR,1,3,MR
+51,erosive osteoarthritis,1,1,CR,0,0,,0,0,
+52,femoroacetabular impingement,3,1,CR,1,2,"CR, CT, MR",2,4,"CR, CT, MR"
+53,Fibrous dysplasia,1,1,CR,2,2,"CR, CT, MR",2,3,"CR, CT, MR"
+54,Fracture,0,0,,0,0,,0,0,
+55,Fracture nonunion,3,0,CR,1,1,CR,2,3,"CR, CT, MR"
+56,Freiberg infraction,3,0,CR,1,1,CR,2,2,"CR, CT, MR"
+57,fusion,0,0,,0,0,,0,0,
+58,gamekeeper thumb,3,0,CR,1,1,CR,2,2,CR
+59,Girdlestone procedure,1,1,CR,2,2,CR,3,3,CR
+60,Glomus tumor,3,0,MR,3,0,MR,2,1,MR
+61,Gout,2,3,CR,2,5,CR,2,2,"CT, MR"
+62,greater tuberosity fracture,1,2,CR,1,3,"CR, CT, MR",2,4,"CR, CT, MR"
+63,haglund syndrome,3,0,CR,1,1,CR,2,2,"CR, CT, MR"
+64,healing fracture,0,0,,0,0,,0,0,
+65,osseous hemangioma,2,1,CR,1,1," CT, MR",2,2,"CR, CT, MR"
+66,heterotopic ossification,0,0,,0,0,,0,0,
+67,hill-sachs deformity,1,2,CR,2,3,"CR, CT, MR",2,4,"CR, CT, MR"
+68,Hip dysplasia,2,1,CR,2,2,CR,3,2,CR
+69,hypertrophic osteoarthropathy,3,0,CR,1,1,CR,3,2,CR
+70,iliotibial band syndrome,3,0,MR,1,1,MR,2,3,MR
+71,Intertrochanteric fracture,2,3,CR,2,5,"CR, CT, MR",2,8,"CR, CT, MR"
+72,Intra-articular fracture,2,5,CR,2,7,"CR, CT, MR",2,9,"CR, CT, MR"
+73,intraarticular body,0,0,,0,0,,0,0,
+74,Intraosseous abscess,3,0,CR,1,1,"CR, CT, MR",2,2,"CR, CT, MR"
+75,ischiofemoral impingement,3,0,MR,3,0,MR,2,1,MR
+76,Joint effusion,0,0,,0,0,,0,0,
+77,Labrum tear,3,0,MR,1,2,MR,2,4,MR
+78,Lateral meniscal tear,3,0,MR,1,2,MR,2,5,MR
+79,ligament repair,0,0,,0,0,,0,0,
+80,Lipoma,3,0,CR,2,2,"CR, CT, MR",2,3,"CR, CT, MR"
+81,Liposarcoma,3,0,CR ,1,2,"CR, CT, MR",2,3,"CR, CT, MR"
+82,Lisfranc fracture,1,2,CR ,1,3,"CR, CT, MR",1,4,"CR, CT, MR"
+83,lunotriquetral coalition,3,0,CR,2,1,CR,2,2,CR
+84,systemic lupus erythematosus arthropathy,1,1,CR,3,2,CR,3,2,CR
+85,Madelung deformity,3,0,CR,1,1,CR,2,2,CR
+86,Maisonneuve fracture,1,2,CR,2,3,CR,2,4,CR
+87,Mallet finger,1,1,CR,2,2,CR,3,3,CR
+88,medial collateral ligament tear,3,0,MR,1,2,MR,2,3,MR
+89,medial gastrocnemius tear strain,3,0,MR,2,1,MR,1,2,MR
+90,Medial meniscal tear,3,0,MR,1,3,MR,2,5,MR
+91,medial patellofemoral ligament tear,0,0,,0,0,,0,0,
+92,melorheostosis,1,1,CR,3,2,CR,3,3,CR
+93,meniscus root tear,3,0,MR,1,1,MR,2,2,MR
+94,morel-lavallee lesion,3,0,MR,1,2,MR,2,3,MR
+95,morton neuroma,3,0,MR,2,2,MR,1,2,MR
+96,Multiple myeloma,2,1,CR,2,2,"CR, CT, MR",2,4,"CR, CT, MR"
+97,Myositis ossificans,2,1,CR,1,1,"CT, MR",2,2,"CT, MR"
+98,Necrotizing fasciitis,3,0,"MR,CT",1,1,"CT, MR",2,2,"CT, MR"
+99,neuropathic arthropathy,2,2,CR,2,3,"CR, CT, MR",2,4,"CR, CT, MR"
+100,Non-ossifying fibroma,1,1,CR,2,3,"CR, CT, MR",3,4,"CR, CT, MR"
+101,Open fracture,1,1,CR,1,2,"CR, CT, MR",3,3,"CR, CT, MR"
+102,ORIF,0,0,,0,0,,0,0,
+103,osteoarthritis,0,0,,0,0,,0,0,
+104,osteochondral injury,2,1,CR,1,2,"CR, CT, MR",2,4,"CR, CT, MR"
+105,Osteochondroma,1,2,CR,1,2,"CT, MR",2,3,"CT, MR"
+106,Osteoid osteoma,1,1,CR,1,2,"CT, MR",2,3,"CT, MR"
+107,osteomalacia,0,0,,1,1,CR,0,0,
+108,Osteomyelitis,2,3,CR,2,2,MR,2,5,MR
+109,Osteonecrosis,1,1,CR,1,3,"CR, CT, MR",2,4,"CR, CT, MR"
+110,Osteosarcoma,1,1,CR,1,2,"CR, CT, MR",2,3,"CR, CT, MR"
+111,osteotomy,0,0,,0,0,,0,0,
+112,paget disease,1,2,CR ,2,1,"CT, MR",2,3,"CT, MR"
+113,paralabral cyst,3,0,MR,1,2,MR,2,3,MR
+114,Parameniscal cyst,3,0,MR,1,1,MR,2,3,MR
+115,Parosteal osteosarcoma,1,1,CR ,2,1,"CT, MR",3,2,"CT, MR"
+116,Parsonage-Turner syndrome,3,0,MR,3,0,MR,2,1,MR
+117,Partial Rotator cuff tear,3,0,MR,1,3,MR,1,4,MR
+118,Patellar dislocation,2,1,CR,1,1,"CR,MR",2,3,"CR, MR"
+119,Patellar tendon tear,3,0,MR,1,1,MR,2,2,MR
+120,Pathologic fracture,1,2,CR ,1,3,"CR, CT, MR",2,4,"CR, CT, MR"
+121,pelvic ring fracture,1,1,CR ,2,2,"CR, CT ",3,3,"CR, CT "
+122,Peripheral nerve sheath tumor,3,0,MR,2,2,MR,1,2,MR
+123,Periprosthetic fracture,2,1,CR ,1,3,"CR, CT, MR",2,4,"CR, CT, MR"
+124,Peroneus brevis split tear,3,0,MR,2,1,MR,1,2,MR
+125,Pigmented villonodular synovitis,3,0,MR,1,1,MR,1,2,MR
+126,Plantar fasciitis,3,0,MR,2,1,MR,1,3,MR
+127,Plantar plate tear,3,0,MR,3,0,MR,2,1,MR
+128,polyethylene liner wear,3,0,CR ,1,2,CR,2,3,CR
+129,posterior cruciate ligament tear,3,0,MR,1,1,MR,2,3,MR
+130,Posterior glenohumeral dislocation,1,2,CR ,2,3,"CR, CT",2,4,"CR, CT"
+131,ossification of the posterior longitudinal ligament,1,1,CR,1,2,CT ,2,4,"CR, CT, MR"
+132,posterior tibial tendon tear,3,0,MR,3,0,MR,1,1,MR
+133,Pott disease,3,0,"MR,CT",2,1,"CT, MR",2,2,"CT, MR"
+134,Psoriatic arthritis,1,2,CR,2,2,CR,2,5,CR
+135,Quadriceps tendon tear,3,0,MR,1,1,MR,1,2,MR
+136,Radial meniscal tear,3,0,MR,1,1,MR,2,3,MR
+137,Renal osteodystrophy,2,1,CR,2,1,"CR,CT",2,3,"CR, CT"
+138,Rheumatoid arthritis,1,2,CR,2,2,CR,2,4,"CR, MR"
+139,Rotator cuff atrophy,0,0,,0,0,,0,0,
+140,scaphoid fracture with avascular necrosis,1,1,CR,2,2,"CR,CT, MR",2,3,"CR, CT, MR"
+141,Scapholunate advanced collapse,2,1,CR,1,1,"CR,CT, MR",2,3,"CR, CT, MR"
+142,scleroderma,2,1,CR,1,1,CR,3,2,"CR,CT, MR"
+143,Segond fracture,1,1,CR,1,1,"CR,MR",2,3,"CR,MR"
+144,Septic arthritis,1,1,CR,1,1,"CR,MR,CT",1,3,"MR,CT"
+145,sickle cell disease,1,1,CR,2,1,"CR, MR,CT",2,3,"CR, CT, MR"
+146,Soft tissue Abscess,3,0,MR,1,2,"CT, MR",2,4,"CT, MR"
+147,Soft tissue hematoma,0,0,,0,0,,0,0,
+148,Soft tissue swelling,0,0,,0,0,,0,0,
+149,spondylolisthesis,3,0,CR,3,0,"CR,MR,CT",3,0,"CR, CT, MR"
+150,spondylolysis,1,2,CR,2,2,"CR,CT, MR",2,5,"CR, CT, MR"
+151,spondylosis,3,0,CR,3,0,"CR,CT, MR",3,0,"CR, CT, MR"
+152,Stener lesion,3,0,MR,3,0,MR,2,1,MR
+153,Stress fracture,1,2,CR,1,2,"CT, MR",2,6,"CR, CT, MR"
+154,stress reaction,0,0,,0,0,,0,0,
+155,Subchondral insufficiency fracture,2,2,CR,2,2,"CT, MR",2,6,"CR, CT, MR"
+156,subluxation,0,0,,0,0,,0,0,
+157,Synovial osteochondromatosis,2,1,CR,1,2,"CR, CT, MR",2,4,"CR, CT, MR"
+158,Synovial sarcoma,3,0,MR,3,0,MR,1,1,MR
+159,talocalcaneal coalition,3,0,CR,1,2,"CR, CT, MR",2,3,"CR,CT, MR"
+160,Tendinosis,0,0,,0,0,,0,0,
+161,tendon repair,0,0,,0,0,,0,0,
+162,tendinopathy,0,0,,0,0,,0,0,
+163,triangular fibrocartilage complex tear,3,0,MR,3,0,MR,2,1,MR
+164,Triceps tendon tear,3,0,MR,2,1,MR,1,2,MR
+165,trimalleolar fracture,1,2,CR,2,2,"CR, CT, MR",2,5,"CR, CT, MR"

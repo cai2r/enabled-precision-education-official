@@ -1,0 +1,14 @@
+Read the following radiology impression and list only the pathologies from the provided list that are explicitly named in the report. The pathology must be mentioned by name as per the list provided, do not infer or assume the presence of a pathology based on the descriptions in the report. The pathology must be directly and specifically mentioned by its exact name as per the list provided. If a pathology is specifically excluded or ruled out with phrases such as "no fracture", or "without evidence of", or "no evidence of", or "without", or "within normal limits" please list that pathology as 'ABSENT'. 
+Present your answer in a CSV format with the columns PathologyID, PathologyName, and Word. Use 'DEFINITE' as the "word" if the pathology is explicitly mentioned as confirmed present. If a pathology is explicitly excluded, list it as 'ABSENT'.
+
+Please explain your answers
+
+BEGIN RADIOLOGY IMPRESSION
+
+{impression}
+
+END RADIOLOGY IMPRESSION
+
+List of Pathologies:
+
+{pathologies}

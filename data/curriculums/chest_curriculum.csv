@@ -1,0 +1,120 @@
+ID,pathology,Y 1 Prio,Y 1 Num Cases,Y 1 Modalities,Y 2 Prio,Y 2 Num Cases,Y 2 Modalities,Y 3 Prio,Y 3 Num Cases,Y 3 Modalities
+1,aberrant right subclavian artery,2,1,CT,1,1,CT,3,1,CT
+2,achalasia,1,2,CR,1,2,CR,2,2,CR
+3,active tuberculosis,2,2,CR,1,2,CR,2,2,CR
+4,acute pulmonary embolism,1,2,CT,1,2,CT,3,2,CT
+5,acute radiation pneumonitis,3,0,CT,2,1,CT,1,2,CT
+6,alpha 1 antitrypsin deficiency,2,1,CT,1,1,CT,3,1,CT
+7,alveolar pulmonary edema,2,1,CR,1,2,CT,2,2,CT
+8,aortic aneurysm,2,1,CR,1,2,CR,3,2,CR
+9,ARDS,3,0,CT,1,2,CT,2,2,CT
+10,asbestos related pleural disease,3,0,CT,1,2,CT,2,2,CT
+11,asbestosis,3,0,CT,2,1,CT,1,2,CT
+12,aspergilloma,2,1,CT,1,3,CT,2,3,CT
+13,allergic bronchopulmonary aspergillosis,3,0,CT,1,2,CT,1,2,CT
+14,angioinvasive aspergillosis,3,0,CT,1,3,CT,2,3,CT
+15,azygos continuation of the ivc,3,0,CT,1,2,CT,2,2,CT
+16,bochdalek hernia,3,0,CT,1,2,CT,2,2,CT
+17,Bronchial atresia,3,0,CT,2,1,CT,1,2,CT
+18,bronchopleural fistula,3,0,CT,1,2,CT,2,2,CT
+19,bronchopneumonia,2,1,CR,2,1,CR,3,1,CR
+20,carcinoid tumor,3,0,CT,2,1,CT,1,1,CT
+21,cardiac bronchus,3,0,CT,1,1,CT,2,1,CT
+22,cardiomems,2,1,CR,2,1,CR,3,1,CR
+23,centrilobular emphysema,2,1,CT,1,1,CT,3,1,CT
+24,chronic pulmonary embolism,3,0,CT,1,2,CT,2,2,CT
+25,contrast interruption,3,0,CT,1,2,CT,2,2,CT
+26,COVID-19,3,0,CT,1,2,CT,2,2,CT
+27,cystic fibrosis,3,0,CT,1,3,CT,2,3,CT
+28,cysts from prior pneumocystic pneumonia,3,0,CT,2,1,CT,1,2,CT
+29,desquamative interstitial pneumonia,3,0,CT,2,1,CT,1,2,CT
+30,dissection,2,2,CT,1,2,CT,1,2,CT
+31,Drug induced pneumonitis,3,0,CT,2,1,CT,1,2,CT
+32,elastofibroma dorsi,3,0,CT,2,1,CT,1,2,CT
+33,empyema,2,1,CT,1,2,CT,3,2,CT
+34,eosinophilic pneumonia,3,0,CT,2,1,CT,1,2,CT
+35,extramedullary hematopoiesis,3,0,CT,2,1,CT,1,2,CT
+36,Fibrosing Chronic Hypersensitivity pneumonitis,3,0,CT,1,2,CT,2,2,CT
+37,fibrothorax,3,0,CT,1,2,CT,2,2,CT
+38,fibrous tumor pleura,3,0,CT,2,1,CT,1,2,CT
+39,foregut duplication cyst,3,0,CT,1,2,CT,2,2,CT
+40,foreign body,1,2,CR,1,2,CR,1,2,CR
+41,giant cell arteritis,3,0,CT,2,1,CT,1,2,CT
+42,ground glass subsolid metastases,3,0,CT,1,1,CT,2,1,CT
+43,hamartoma,3,0,CT,1,3,CT,2,3,CT
+44,hemothorax,1,1,CT,2,1,CT,3,1,CT
+45,hiatal hernia,2,1,CR,1,1,CR,3,1,CR
+46,high position intra-aortic balloon pump,1,1,CR,2,1,CR,3,1,CR
+47,Hilar adenopathy,3,0,CR,1,3,CR,2,3,CR
+48,infectious bronchiolitis,2,1,CT,1,2,CT,2,2,CT
+49,Intralobar Sequestration,3,0,CT,1,2,CT,2,2,CT
+50,intramural hematoma,2,2,CT,1,2,CT,1,2,CT
+51,langerhans cell histiocytosis,3,0,CT,2,1,CT,1,2,CT
+52,leadless pacemaker,2,1,CR,2,1,CR,3,1,CR
+53,Left lower lobe collapse,1,1,CR,1,1,CR,3,1,CR
+54,Left upper lobe collapse,2,1,CR,1,2,CR,2,2,CR
+55,lymphocytic interstitial pneumonitis,3,0,CT,2,1,CT,1,2,CT
+56,lipoid pneumonia,3,0,CT,2,1,CT,1,2,CT
+57,lobar consolidation,1,1,CR,2,1,CR,3,1,CR
+58,Lung mass,1,2,CR,2,1,CR,3,2,CR
+59,Lung RADS 0,3,0,CT,2,2,CT,1,2,CT
+60,Lung RADS 2,3,0,CT,2,1,CT,2,1,CT
+61,Lung RADS 3,3,0,CT,2,1,CT,1,2,CT
+62,Lung RADS 4A,3,0,CT,2,1,CT,1,2,CT
+63,Lung RADS 4B,3,0,CT,2,1,CT,1,2,CT
+64,lymphangitic carcinomatosis,3,0,CT,2,1,CT,1,2,CT
+65,lymphoma,2,1,CR,1,2,CR,3,2,CR
+66,malpositioned central line,1,2,CR,2,1,CR,3,2,CR
+67,mediastinal hematoma,3,0,CT,1,2,CT,2,2,CT
+68,mediastinal invasion,3,0,CT,1,1,CT,2,1,CT
+69,mediastinitis,3,0,CT,1,2,CT,2,2,CT
+70,mesothelioma,3,0,CT,2,1,CT,1,2,CT
+71,metastases,3,0,CT,2,1,CT,1,2,CT
+72,miliary tuberculosis,3,0,CT,2,2,CT,2,2,CT
+73,morgagni hernia,3,0,CT,1,2,CT,2,2,CT
+74,peripheral nerve sheath tumor,3,0,CT,1,2,CT,2,2,CT
+75,nonspecific interstitial pneumonia,3,0,CT,2,1,CT,1,2,CT
+76,nontuberculous mycobacterial infection,2,1,CT,1,2,CT,2,2,CT
+77,organizing pneumonia,3,0,CT,1,2,CT,2,2,CT
+78,paraseptal emphysema,2,1,CT,1,1,CT,3,1,CT
+79,Paraspinal metastases,3,0,CT,1,2,CT,2,2,CT
+80,penetrating atherosclerotic ulcer,3,0,CT,1,2,CT,1,2,CT
+81,pericardial cyst,3,0,CT,1,2,CT,2,2,CT
+82,pneumocystis pneumonia,3,0,CT,1,2,CT,2,2,CT
+83,pneumomediastinum,1,2,CR,2,1,CT,3,2,CR
+84,pneumoperitoneum,1,2,CR,2,1,CR,3,2,CR
+85,Poland syndrome,3,0,CT,3,0,CT,1,2,CT
+86,probable usual interstitial pneumonia,3,0,CT,1,2,CT,2,2,CT
+87,pseudoaneurysm,2,1,CT,1,2,CT,1,2,CT
+88,pulmonary alveolar proteinosis,3,0,CT,1,2,CT,2,2,CT
+89,pulmonary hemorrhage,3,0,CT,1,2,CT,2,2,CT
+90,pulmonary hypertension,3,0,CT,1,1,CT,3,1,CT
+91,pulmonary lymphoma,3,0,CT,2,1,CT,1,1,CT
+92,relapsing polychondritis,3,0,CT,2,1,CT,1,2,CT
+93,respiratory bronchiolitis,3,0,CT,1,2,CT,2,2,CT
+94,right aortic arch,2,2,CR,1,2,CR,1,2,CR
+95,right mainstem intubation,1,1,CR,2,1,CR,3,1,CR
+96,Right middle Lobe collapse,2,1,CR,1,1,CR,2,1,CR
+97,Round atelectasis,3,0,CT,1,2,CT,2,2,CT
+98,Right upper lobe collapse,2,1,CR,1,1,CR,2,1,CR
+99,saber-sheath trachea,3,0,CT,1,1,CT,2,1,CT
+100,sarcoidosis,3,0,CT,1,2,CT,2,2,CT
+101,squamous cell lung carcinoma,3,0,CT,1,2,CT,2,2,CT
+102,subsolid lung cancer,3,0,CT,1,1,CT,2,1,CT
+103,supraclavicular lymphadenopathy,3,0,CT,1,1,CT,2,1,CT
+104,superior vena cava obstruction,3,0,CT,2,1,CT,1,2,CT
+105,takayasu arteritis,3,0,CT,2,1,CT,1,2,CT
+106,tension pneumothorax,1,2,CR,2,1,CR,3,2,CR
+107,teratoma,3,0,CT,1,2,CT,2,2,CT
+108,thymic cyst,3,0,CT,1,2,CT,2,2,CT
+109,thymic hyperplasia,2,1,CR,1,2,CR,3,2,CR
+110,thymoma,3,0,CT,1,2,CT,2,2,CT
+111,tracheal bronchus,2,1,CT,1,1,CT,3,1,CT
+112,tracheal stenosis,3,0,CT,2,1,CT,1,2,CT
+113,tracheobronchomalacia,3,0,CT,2,1,CT,1,2,CT
+114,tracheobronchopathia osteochondroplastica,3,0,CT,2,1,CT,1,2,CT
+115,lung transplant rejection,3,0,CT,2,1,CT,1,2,CT
+116,treated lymphoma,3,0,CT,1,2,CT,2,2,CT
+117,usual interstitial pneumonia,3,0,CT,1,2,CT,2,2,CT
+118,viral pneumonia,2,1,CR,2,1,CR,3,1,CR
+119,Whole lung collapse,1,2,CR,2,1,CR,2,2,CR

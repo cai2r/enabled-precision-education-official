@@ -1,0 +1,18 @@
+You are a radiologist reading the radiology impression below.
+
+Read the following radiology impression and list only the pathologies from the provided list that are explicitly named in the report as either possible or definite. The pathology must be mentioned by name as per the list provided. For example, if the report says 'Patient has a gallstone', then 'gallstone' should be listed as 'DEFINITE'. If the report says 'Patient may have a gallstone', then 'gallstone' should be listed as 'POSSIBLE'.
+If a pathology is specifically excluded or ruled out with phrases such as "no fracture", or "without evidence of", or "no evidence of", or "without", or "within normal limits", please list that pathology as 'ABSENT'. For example, if the report says 'No evidence of a fracture', then 'fracture' should be listed as 'ABSENT'.
+Do not infer or assume the presence of a pathology based on the descriptions in the report. For example if the report says mild gallbladder wall thickening do not list cholecystitis as a possible as that would be an inference.
+Present your answer in a CSV format with the columns PathologyID, PathologyName, and Word. Use 'DEFINITE' as the "word" if the pathology is mentioned by name as confirmed present, and 'POSSIBLE' if the pathology is mentioned by name as a possibility. If a pathology is explicitly excluded, list it as 'ABSENT'.
+Please remember that you should not infer the presence of a pathology based on symptoms or descriptions in the report. The pathology must be explicitly stated by name. Do not list any pathologies that are not in the list below.
+After listing the pathologies, please explain your answers and the reasoning behind your classifications.
+
+BEGIN RADIOLOGY IMPRESSION
+
+{impression}
+
+END RADIOLOGY IMPRESSION
+
+List of Pathologies:
+
+{pathologies}

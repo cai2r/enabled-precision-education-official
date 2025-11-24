@@ -1,0 +1,114 @@
+ID,pathology,Y 1 Prio,Y 1 Num Cases,Y 1 Modalities,Y 2 Prio,Y 2 Num Cases,Y 2 Modalities,Y 3 Prio,Y 3 Num Cases,Y 3 Modalities
+1,Achondroplasia,3,0,CR,3,0,CR,1,1,CR
+2,adenoid hypertrophy,3,0,CR,2,1,CR,1,1,CR
+3,agenesis of the corpus callosum,3,0,US,1,1,US,2,2,US
+4,Amniotic band,3,0,CR,3,0,CR,1,1,CR
+5,Anterior mediastinal mass,2,1,CR,1,1,"CR,CT,MR",3,1,"CR,CT,MR"
+6,acute appendicitis,1,2,US,2,2,"US,CT,MR",2,3,"US,CT,MR"
+7,atypical pneumonia,2,1,CR,1,2,CR,3,2,CR
+8,Autosomal recessive polycystic kidney disease,3,0,US,2,1,US,1,2,US
+9,blount disease,1,1,CR,2,2,CR,2,2,CR
+10,Bone bar,3,0,CR,3,0,"CR,MR",1,1,"CR,MR"
+11,Bowing fracture,1,1,CR,3,1,CR,3,1,CR
+12,Cephalohematoma,3,0,"CR,US",1,1,"CR,US",2,2,US
+13,Choledochal cyst,3,0,US,3,0,US,1,1,"US,MR"
+14,Chondroblastoma,3,0,CR,3,0,CR,1,1,CR
+15,congenital deformity of foot,3,0,CR,3,0,CR,1,1,CR
+16,complex pleural effusion,3,0,US,1,1,US ,2,2,US
+17,Congenital diaphragmatic hernia,1,1,CR,2,2,CR,2,2,CR
+18,Congenital lobar emphysema,3,0,CR,1,1,"CR,CT",2,2, CT
+19,Croup,1,1,CR,2,2,CR,2,2,CR
+20,Cystic fibrosis,3,0,CR,1,1,"CR,CT",2,2,"CR,CT"
+21,Cystic pulmonary airway malformation,3,0,CR,1,1,"CR,CT",2,2, CT
+22,Developmental dysplasia of the hip,1,1,CR,1,2,US,3,2,"CR,US"
+23,Discoid meniscus,3,0,MR,1,1,MR,2,2,MR
+24,Distal bowel obstruction,1,1,CR,1,2,CR,3,2,CR
+25,duodenal atresia,1,1,CR,2,2,"CR,RF,XA",3,2,"CR,RF,XA"
+26,Duplex collecting system,3,0,US,1,1,US,1,2,MR
+27,Duplication cyst,3,0,US,3,0,US,1,1,US
+28,Esophageal atresia,1,1,CR,2,2,CR,3,2,CR
+29,ewing sarcoma,3,0,CR,1,1,"CR,MR",1,2,"CR,MR"
+30,Fallopian tube torsion,3,0,US,3,0,US ,1,1,"US,CT,MR"
+31,Fibromatosis colli,3,0,US,1,1,US,2,2,US
+32,Fibrous dysplasia,3,0,CR,1,1,CR,2,2,CR
+33,Foreign body aspiration,1,1,CR,1,2,CR,3,2,CR
+34,medial humeral epicondyle fracture,2,1,CR,1,1,CR,3,1,CR
+35,freiberg infraction,1,1,CR,2,2,CR,2,2,CR
+36,small left colon,3,0,"RF,XA",1,1,"RF,XA",3,1,"RF,XA"
+37,germinal matrix hemorrhage grade 1-2,1,2,US,2,3,US,2,3,US
+38,germinal matrix hemorrhage grade 3-4,1,1,US,2,2,US,2,2,US
+39,Hepatoblastoma,2,1,US,1,2,"CT,MR",3,2,"CT,MR"
+40,heterotaxy syndrome,3,0,CR,3,0,CR,1,1,CR
+41,Hip joint effusion,1,1,US,3,1,US,3,1,US
+42,hirschsprung disease,3,0,"RF,XA",1,1,"RF,XA",1,2,"RF,XA"
+43,Hutch diverticulum,3,0,"RF,XA",3,0,"RF,XA",1,1,"RF,XA"
+44,hydrometrocolpos,3,0,US,1,1,US,2,2,US
+45,Hypertrophic pyloric stenosis,1,1,US,2,2,US,3,2,US
+46,Ileal atresia,3,0,"RF,XA",3,0,"RF,XA",1,1,"RF,XA"
+47,Ileocolic Intussusception,1,2,US,2,3,US,3,3,US
+48,In utero testicular torsion,3,0,US,1,1,US,3,1,US
+49,Inguinal hernia,3,0,CR,1,1,CR,3,1,CR
+50,Jejunal atresia,3,0,CR,1,1,CR,3,1,CR
+51,Juvenile idiopathic arthritis,3,0,CR,3,0,CR,1,1,"CR,MR"
+52,Langerhans cell histiocytosis,3,0,CR,1,1,CR,1,2,"CR,MR"
+53,lateral humeral condyle fracture,1,1,CR,2,2,CR,2,2,CR
+54,legg-calve-perthes disease,1,1,CR,2,2,MR,1,2,MR
+55,hepatic hemangioma,3,0,US,3,0,US,1,1,US
+56,Lymphatic malformation,3,0,US,3,0,"US,MR",1,1,"US,MR"
+57,meconium aspiration syndrome,1,1,CR,2,2,CR,2,2,CR
+58,Meconium ileus,3,0,"RF,XA",3,0,"RF,XA",1,1,"RF,XA"
+59,Meconium peritonitis,3,0,CR,1,1,CR,2,2,CR
+60,midgut volvulus,1,1,"RF,XA",1,2,"RF,XA",1,3,"RF,XA"
+61,monteggia fracture-dislocation,3,0,CR,1,1,CR,1,2,CR
+62,Multicystic dysplastic kidney,1,1,US,2,2,US,2,2,"US,MR"
+63,Multiple hereditary exostoses,1,1,CR,3,1,CR,3,1,CR
+64,Neonatal adrenal hemorrhage,3,0,US,3,0,US,1,1,US
+65,Neonatal pneumothorax,1,1,CR,2,2,CR,2,2,CR
+66,Neuroblastoma,1,1,US,1,2,"CT,MR",1,3,"CT,MR"
+67,Non-accidental trauma,1,1,CR,1,2,CR,1,3,CR
+68,osgood-schlatter disease,1,1,CR,2,2,CR,2,2,CR
+69,osteochondritis dissecans,3,0,CR,1,1,CR,1,2, MR
+70,Osteogenesis imperfecta,1,1,CR,3,1,CR,3,1,CR
+71,Osteomyelitis,3,0,CR,1,1,CR,1,2,"CR,MR"
+72,Osteopetrosis,3,0,CR,3,0,CR,1,1,CR
+73,Osteosarcoma,3,0,CR,1,1,"CR,MR",1,2,"CR,MR"
+74,Ovarian torsion,1,1,US,2,2,"US,CT,MR",2,2,"US,CT,MR"
+75,Pectus excavatum,3,0,CR,1,1,CR,2,2,CT
+76,Periventricular leukomalacia,2,1,US,1,2,US,3,2,US
+77,pneumatosis intestinalis,1,2,CR,2,3,CR,2,3,CR
+78,Pneumomediastinum,1,1,CR,2,2,CR,2,2,CR
+79,Pneumoperitoneum,1,2,CR,1,3,CR,1,4,CR
+80,Portal venous gas,1,1,CR,2,2,CR,3,2,CR
+81,Posterior mediastinal mass,3,0,CR,1,1,"CR,CT,MR",1,2,"CR,CT,MR"
+82,Posterior urethral valves,1,1,"RF,XA",2,2,"RF,XA",2,2,"RF,XA"
+83,Proximal tibial metaphyseal buckle fracture,3,0,CR,1,1,CR,3,1,CR
+84,Pulmonary interstitial emphysema,1,1,CR,2,2,CR,2,2,CR
+85,Reflux nephropathy,3,0,US,1,1,US,2,2,US
+86,Rhabdomyosarcoma,3,0,US,3,0,"US,CT,MR",1,1,"US,CT,MR"
+87,Rickets,3,0,CR,1,1,CR,2,2,CR
+88,Round pneumonia,1,1,CR,2,2,CR,2,2,CR
+89,pulmonary sequestration,3,0,CT,1,1,CT,2,2,CT
+90,Shunt vascularity,1,1,CR,2,2,CR,2,2,CR
+91,Slipped capital femoral epiphysis,1,1,CR,3,1,MR,1,2,MR
+92,Small bowel intussusception,1,1,US,2,2,US,2,2,US
+93,Spermatic cord torsion,3,0,US,1,1,US,3,1,US
+94,Subgaleal hematoma,3,0,US,1,1,US,2,2,US
+95,Supracondylar fracture,1,1,CR,2,2,CR,2,2,CR
+96,Surfactant deficiency,1,1,CR,3,1,CR,3,1,CR
+97,Tarsal coalition,3,0,CR,2,1,CR,1,2,"CR,CT,MR"
+98,tethered cord syndrome,1,1,US,2,2,US,2,2,US
+99,Tetralogy of Fallot,1,1,CR,3,0,CR,3,1,CR
+100,Thyroglossal duct cyst,3,0,US,2,1,US,1,1,US
+101,Tillaux fracture,1,1,CR,3,1,CR,3,1,CR
+102,toddler fracture,1,1,CR,2,2,CR,2,2,CR
+103,torsion of testicular appendage,1,1,US,1,2,US,2,3,US
+104,Transient tachypnea of the newborn,1,1,CR,2,2,CR,3,2,CR
+105,Triplane fracture,2,1,CR,1,1,CR,3,1,CR
+106,Unicameral bone cyst,1,1,CR,2,2,CR,2,2,CR
+107,Ureteropelvic junction obstruction,3,0,US,1,1,"US,MR",2,2,"US,MR"
+108,Vascular ring,3,0,"RF,XA",1,1,"RF,XA",1,2,"CT,MR"
+109,Venous malformation,3,0,US,3,0,"US,MR",1,1,"US,MR"
+110,Vesicoureteral reflux grade 2,1,1,"RF,XA",1,2,"RF,XA",3,1,"RF,XA"
+111,Wilms tumor,1,1,US,1,2,"US,CT,MR",3,2,"US,CT,MR"
+112,Vesicoureteral reflux grade 3,1,1,"RF,XA",1,2,"RF,XA",3,1,"RF,XA"
+113,Vesicoureteral reflux grade 4,1,1,"RF,XA",1,2,"RF,XA",3,1,"RF,XA"

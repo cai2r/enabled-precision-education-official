@@ -1,0 +1,14 @@
+You are a musculoskeletal radiologist reading the radiology impression below.
+
+Your task is to list only those pathologic conditions from the list of pathologies below that are explicitly mentioned in the radiology impression as either possible or definite. The pathology should be included strictly if it is specifically named in the report. Do not infer the presence or absence of a pathology that is not explicitly named in the report. If a pathology is not clearly mentioned, it should not be included in the output. If a pathology is specifically excluded with phrases such as "no fracture", or "without evidence of", or  "no evidence of", or "without", or "within normal limits", please list that pathology as ABSENT. 
+Present your answer in a CSV format with the columns PathologyID, PathologyName, and Word. Use 'DEFINITE' as the "Word" if the pathology is explicitly mentioned as confirmed present, and 'POSSIBLE' if the pathology is explicitly suggested as a possibility. If a pathology is explicitly excluded, list it as 'ABSENT'. Please explain your answers.
+
+BEGIN RADIOLOGY IMPRESSION
+
+{impression}
+
+END RADIOLOGY IMPRESSION
+
+List of Pathologies:
+
+{pathologies}
