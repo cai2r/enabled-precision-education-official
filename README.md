@@ -1,1 +1,3 @@
+# Artificial Intelligence-Enabled Precision Education: A Novel Tool to Augment Radiology Residency Training
+
 This is the official repository accompanying the paper Artificial Intelligence-Enabled Precision Education: A Novel Tool to Augment Radiology Residency Training. It contains the code and prompts used to run GPT, as well as the scripts employed to compute all statistical analyses presented in the study.
